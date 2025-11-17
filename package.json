@@ -1,0 +1,19 @@
+{
+  "name": "frame-master-plugin-html-search-engine",
+  "version": "0.1.0",
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5",
+    "frame-master": "^2.0.5"
+  },
+  "dependencies": {
+    "cheerio": "^1.1.2"
+  },
+  "exports": {
+    ".": "./index.ts",
+    "./client": "./src/client.ts"
+  }
+}
