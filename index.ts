@@ -117,22 +117,6 @@ const searchIndexPlugin: (params: SearchIndexParams) => FrameMasterPlugin = (
       ],
     },
   },
-  serverConfig: {
-    /*
-    routes: {
-      "/search-map.json": () => {
-        return new Response(
-          Bun.file(join(getBuilder()?.getConfig()?.outdir!, "search-map.json")),
-          {
-            headers: {
-              "Content-Type": "application/json",
-            },
-          }
-        );
-      },
-    },
-    */
-  },
 });
 
 function extractTextFromHTML<KeyIn extends Array<string>>(
